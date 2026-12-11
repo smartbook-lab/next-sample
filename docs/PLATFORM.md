@@ -1,5 +1,7 @@
 # Next.js setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 An App Router client view backed by the same server SDK implementation.
 
 ```sh
