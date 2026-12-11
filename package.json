@@ -1,0 +1,34 @@
+{
+  "name": "smartbook-next-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file=.env backend/server.mjs",
+    "test": "node --test backend/*.test.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "serve": "next start",
+    "wallet:report": "node --env-file=.env scripts/wallet-report.mjs",
+    "test:integration": "node scripts/test-integration.mjs"
+  },
+  "dependencies": {
+    "@smartbook/auth": "0.1.0",
+    "@smartbook/smarteepay": "0.1.0",
+    "redis": "6.4.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "next": "16.5.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smartbook-social/next-sample.git"
+  },
+  "homepage": "https://github.com/smartbook-social/next-sample#readme",
+  "bugs": {
+    "url": "https://github.com/smartbook-social/next-sample/issues"
+  }
+}
